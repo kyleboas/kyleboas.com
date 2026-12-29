@@ -30,8 +30,6 @@ a.card:hover,a.card:focus-visible{background:var(--hov)}
 /* Round mark with its own light and dark files */
 .card picture{flex-shrink:0}
 .icon.bare{border-radius:0;box-shadow:none!important}
-/* Non-square transparent logo: show all of it, no tile edge */
-.icon.wide{object-fit:contain;border-radius:0;box-shadow:none!important}
 .desc{color:var(--c2);font-size:14px;line-height:1.5}
 
 /* Writing */
